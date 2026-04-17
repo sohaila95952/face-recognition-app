@@ -8,7 +8,6 @@ import os
 import math
 from sklearn import neighbors
 from face_recognition.face_recognition_cli import image_files_in_folder
-from tensorflow.keras.preprocessing.image import ImageDataGenerator, img_to_array, load_img
 from tqdm import tqdm
 
 # ─────────────────────────────────────────────
