@@ -3,6 +3,5 @@ face_recognition
 numpy
 Pillow
 scikit-learn
-cmake
 dlib
 tqdm
